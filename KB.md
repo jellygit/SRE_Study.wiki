@@ -81,7 +81,7 @@ note:
 | [Visual Studio Code](https://code.visualstudio.com/) | O (git연동) | X, web          | 무료 | markdown(plugin, foam) |
 
 note: 
-- obsidian: version history 혹은 version controll 까지 하려면 obisidian + git 을 써야 하나, 이 경우 여러 장치에서 관리가 어렵다.
+- obsidian: version history 혹은 version control 까지 하려면 obisidian + git 을 써야 하나, 이 경우 여러 장치에서 관리가 어렵다.
 - moinmoin: 로컬 시스템에서 실행하는 위키로 사용 가능함. 모바일 장치에서 사용하긴 어렵다.
 - notion: 온/오프라인 사용 및 동기화, 버전 컨트롤, 여러 장치 사용, 모바일에서 사용 모두 만족하나 문서 생성 수 제한 있음 - 유료버전 써야 함
 
