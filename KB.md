@@ -109,4 +109,4 @@ EOD
 ---
 
 
-[[README]]
+[[README]] #slide #학습조직
