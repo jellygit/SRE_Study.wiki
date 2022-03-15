@@ -40,7 +40,7 @@ Site Reliability Engineering
 
 # 학습 자료
 ## 1. 3월 목표
-### 학습 내용의 기록 방법
+### 지식 축적, 관리 
 - [[KB]]: Knowledge base, 지식 축적을 위한 방법과 툴 소개.
 	-  obsidian에서 [[markdown]] 사용을 권장.
 ### 편집기: editor
@@ -62,4 +62,3 @@ Site Reliability Engineering
 | [Vim, 두 가지 관점](https://johngrib.github.io/wiki/two-views-of-vim/)                                    | #editor #vim       | vim 고급 사용 방법                                                       |
 
 ## 1. 4월 목표
-- 작성 중

@@ -8,7 +8,7 @@
  - 소프트웨어 자산 관리(SAM, Software Asset Management)
 - 비즈니스 모델의 이해
 	- 상용 소프트웨어의 비즈니스 모델의 변화
-	- 오픈 소스로 기반 회사의 비즈니스 모델
+	- 오픈 소스 기반 회사의 비즈니스 모델
  - 불법 복제로 인한 피해 방지
 
 ---
@@ -228,4 +228,4 @@ EOD
 
 ---
 
-[[README]] #license #software #gnu
+[[Home]] #license #software #gnu
