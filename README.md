@@ -41,9 +41,11 @@ Site Reliability Engineering
 # 학습 자료
 ## 1. 3월 목표
 ### 학습 내용의 기록 방법
-- [[KB]]: 학습한 내용의 축적을 하기 위한 방법. obsidian에서 [[markdown]] 사용을 권장.
+- [[KB]]: Knowledge base, 지식 축적을 위한 방법과 툴 소개.
+	-  obsidian에서 [[markdown]] 사용을 권장.
 ### 편집기: editor
-- [[editor]]: 왜 Vim 을 알아야 하나
+- [[editor]]: 왜 Vim 을 알아야 하나.
+	- xNIX를 쓴다면 쉘과 VIM을 피할 수 없다.
 ### 소프트웨어 라이선스
 - [[Software License]]: 다양한 소프트웨어 라이선스의 이해
 ### 질문 잘하는 방법

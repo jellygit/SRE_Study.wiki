@@ -1,7 +1,11 @@
-# 자신만의 지식베이스 / 핸드북을 만들자
+### 자신만의 지식베이스 / 핸드북을 만들자
 
 note: 컨플루언스나 모니위키가 KB 에 해당, 그러나 온라인이어야 조회 가능: 오프라인에선???
 
+---
+
+### 왜 KB를 만들어야 하나?
+- 지식 노동자: 지식과 경험을 보존하고, 연결
 - 필드(서버실)을 가야하는 엔지니어는 자신만의 핸드북이 있어야 한다.
 	- 서버실에서 sub IP 추가, bonding 설정 해야 하면?
 	- 스위치 admin close 된 포트를 열거나 vlan 변경해야 하면?
@@ -21,7 +25,7 @@ note: 컨플루언스나 모니위키가 KB 에 해당, 그러나 온라인이�
 
 ---
 
-# KB 예시
+### KB 예시
 - [Microsoft MSDN](https://docs.microsoft.com/en-us/)
 - [Red Hat Customer Potal](https://access.redhat.com/search/#/)
 - [The Linux Document Project](https://tldp.org/)
@@ -35,7 +39,7 @@ note:
 
 ---
 
-# 구축 팁
+### 구축 팁
 - 언제 어디서나 볼 수 있도록: 여러 기기 동기화
 - *보안*, *자료유출*
 	- 기밀 / 비밀 정보 없도록 유의
@@ -45,7 +49,7 @@ note: 개인 장치에 회사 기밀/비밀 자료를 저장하거나 유출해�
 
 ---
 
-# KB 구축 시 고려사항
+### KB 구축 시 고려사항
 - 검색 편리
 - 프로그램에 대한 종속성
 - 문서간 연관성
@@ -87,7 +91,7 @@ note:
 
 ---
 
-# 자료 작성  주의점
+### 자료 작성  주의점
 - 공식 자료(공식 홈페이지)가 최우선 순위
 	- 공신력 있거나 관리 잘되는 QnA 사이트: MSDN, Stackoverflow, github
 - 네이버는 네버..
@@ -96,7 +100,7 @@ note:
 
 ---
 
-# 기타 참고 자료
+### 기타 참고 자료
 - [생각 정리하기](https://www.canda.blog/think-stack/)
 - [마크다운 markdown 작성법](https://gist.github.com/ihoneymon/652be052a0727ad59601)
 
@@ -107,6 +111,5 @@ note: 이런 식으로 여러 도구를 이용하여 아이디어 정리하는 �
 EOD
 
 ---
-
 
 [[README]] #slide #학습조직
