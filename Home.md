@@ -41,14 +41,17 @@ Site Reliability Engineering
 # 학습 자료
 ## 1. 3월 목표
 ### 학습 내용의 기록 방법
-- [[KB]]: 학습한 내용의 축적을 하기 위한 방법. obsidian에서 [[markdown]] 사용을 권장.
+- [[KB]]: Knowledge base, 지식 축적을 위한 방법과 툴 소개.
+	-  obsidian에서 [[markdown]] 사용을 권장.
 ### 편집기: editor
-- [[editor]]: 왜 Vim 을 알아야 하나
+- [[editor]]: 왜 Vim 을 알아야 하나.
+	- xNIX를 쓴다면 쉘과 VIM을 피할 수 없다.
 ### 소프트웨어 라이선스
 - [[Software License]]: 다양한 소프트웨어 라이선스의 이해
 ### 질문 잘하는 방법
 - [[How To Ask Questions The Smart Way]]
 ### 자율학습: IT 엔지니어 기초 상식
+
 | 제목                                                                                                      | 분류               | 설명                                                                     |
 | --------------------------------------------------------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------ |
 | [missing semester](https://missing-semester-kr.github.io/)                                                | #essential         | 컴퓨터 공학과 기본 지식(bash, vim, regex, git, 암호화,... etcs)          |
@@ -59,3 +62,4 @@ Site Reliability Engineering
 | [Vim, 두 가지 관점](https://johngrib.github.io/wiki/two-views-of-vim/)                                    | #editor #vim       | vim 고급 사용 방법                                                       |
 
 ## 1. 4월 목표
+- 작성 중
