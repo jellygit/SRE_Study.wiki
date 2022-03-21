@@ -1,3 +1,7 @@
+---
+created: 2022-03-21 1356
+updated: 2022-03-21 1357
+---
 ### TEXT Editor
 
 ---
@@ -19,7 +23,7 @@
 	- 1999, [nano](https://www.nano-editor.org/)
 - 1991, [vim](https://www.vim.org/)
 
----
+--
 
  현대 유명 Editor (1/2)
  
