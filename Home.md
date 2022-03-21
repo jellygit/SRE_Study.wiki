@@ -39,7 +39,7 @@ Site Reliability Engineering
 ---
 
 # 학습 자료
-## 1. 3월 목표
+## 2022 년 3 월
 ### 지식 축적, 관리 
 - [[KB]]: Knowledge base, 지식 축적을 위한 방법과 툴 소개.
 	-  obsidian에서 [[markdown]] 사용을 권장.
@@ -61,4 +61,29 @@ Site Reliability Engineering
 | [VI Editor](https://wiki.kldp.org/KoreanDoc/html/Vim_Guide-KLDP/Vim_Guide-KLDP.html)                      | #editor            | vi 에디터 사용방법                                                       |
 | [Vim, 두 가지 관점](https://johngrib.github.io/wiki/two-views-of-vim/)                                    | #editor #vim       | vim 고급 사용 방법                                                       |
 
-## 1. 4월 목표
+---
+
+## 2022 년 4 월
+- 퍼블릭 클라우드 서비스(PCP, Public Cloud Provider) 현황
+- 기본 네트워크 구성 - 인스턴스 생성
+- Wordpress WEB / DB 분리 구성
+
+---
+
+## 2022 년 5 월
+- [[ssm]] 구성
+
+---
+## 2022 년 6 월
+
+---
+## 2022 년 7 월
+
+---
+## 2022 년 8 월
+
+---
+## 2022 년 9 월
+
+---
+## 2022 년 10 월

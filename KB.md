@@ -27,10 +27,9 @@ note: 컨플루언스나 모니위키가 KB 에 해당, 그러나 온라인이�
 
 ### KB 예시
 - [Microsoft MSDN](https://docs.microsoft.com/en-us/)
-- [Red Hat Customer Potal](https://access.redhat.com/search/#/)
+- [Red Hat Customer Potal](https://access.redhat.com/search/#/): [예시](https://access.redhat.com/errata/RHSA-2020:3803)
 - [The Linux Document Project](https://tldp.org/)
-	- 각종 리북스 배포판 문서/Wiki
-	
+	- 각종 리북스 배포판 문서/Wiki: [예시](https://wiki.archlinux.org/title/Installation_guide)
 note: 
 
 - Microsoft 는 MSDN 이라는 개발자 네트워크에 방대한 문서가 존재
@@ -97,6 +96,15 @@ note:
 - 네이버는 네버..
 	- 개인 블로그는 우선순위를 낮게 -> 업데이트 관리가 안됨, 잘못된 정보 정정이 안되는 등
 	- IT 기술 문서는 한글보다 영어 우선: 최신 IT 기술 누가 만드나?
+
+---
+
+### 지식/테스크 관리 기법
+- 툴부터 소개했지만, 자신만의 지식/테스크 관리 기법을 찾아 유지 해야 함
+	- GTD(getting things done)
+	- Zettelkasten
+	
+note: 자료가 어느 정도 모이면 예전 자료가 먼지 쌓인채로 활용이 안된다. 이를 방지하려면 검색이 잘 될 수 있도록, 또 연관 문서와 유기적인 연결을 해야 한다.
 
 ---
 

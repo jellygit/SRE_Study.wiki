@@ -111,10 +111,11 @@ note: 프로그램 내 도움말이 방대한 내용을 담고 있다.
 ---
 
 ### Vim 고급
-| 제목                                                                                 | 분류         | 설명               |
-| ------------------------------------------------------------------------------------ | ------------ | ------------------ |
-| [VI Editor](https://wiki.kldp.org/KoreanDoc/html/Vim_Guide-KLDP/Vim_Guide-KLDP.html) | #editor      | vi 에디터 사용방법 |
-| [Vim, 두 가지 관점](https://johngrib.github.io/wiki/two-views-of-vim/)               | #editor #vim | vim 고급 사용 방법 |
+| 제목                                                                                 | 분류                  | 설명                 |
+| ------------------------------------------------------------------------------------ | --------------------- | -------------------- |
+| [VI Editor](https://wiki.kldp.org/KoreanDoc/html/Vim_Guide-KLDP/Vim_Guide-KLDP.html) | #editor               | vi 에디터 사용방법   |
+| [Vim, 두 가지 관점](https://johngrib.github.io/wiki/two-views-of-vim/)               | #editor #vim          | vim 고급 사용 방법   |
+| [Vim 교정학원](https://www.youtube.com/watch?v=lNWuf48vgV4)                          | #editor #vim #youtube | vim 다양한 기능 탐구 |
 
 ---
 

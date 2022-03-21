@@ -110,7 +110,7 @@ note: 메이져 버전 업그레이드 시 판매하던 방식에서 구독 방�
 - Boost Software License 1.0
 - Creative Commons Zero v1.0 Universal
 
----
+--
 
 ### OSS / FS (2/2)
 - Eclipse Public License 2.0
