@@ -1,3 +1,7 @@
+---
+created: 2022-03-21 1357
+updated: 2022-04-10 0952
+---
 ### 자신만의 지식베이스 / 핸드북을 만들자
 
 note: 컨플루언스나 모니위키가 KB 에 해당, 그러나 온라인이어야 조회 가능: 오프라인에선???
@@ -65,8 +69,8 @@ note:
 
 ## 개인 문서 / 회사 자료 구분
 다음 중, 개인 자료와 회사 자료를 구분하시오
-1. CLI 명령어
-2. 내부 IP 목록
+1. Linux Shell CLI 명령어 예제
+2. 서비스 장비 내부 IP 목록
 3. OS, 어플리케이션 버그
 4. [[CVE]]
 5. 네트워크 구성도
@@ -111,6 +115,7 @@ note:
 ### 기타 참고 자료
 - [생각 정리하기](https://www.canda.blog/think-stack/)
 - [마크다운 markdown 작성법](https://gist.github.com/ihoneymon/652be052a0727ad59601)
+- [인포메이션 아키텍처](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=12411008)
 
 note: 이런 식으로 여러 도구를 이용하여 아이디어 정리하는 경우도 있으니 참고
 

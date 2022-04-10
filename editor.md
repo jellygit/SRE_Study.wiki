@@ -1,6 +1,6 @@
 ---
 created: 2022-03-21 1356
-updated: 2022-03-21 1357
+updated: 2022-04-10 0950
 ---
 ### TEXT Editor
 
@@ -8,7 +8,7 @@ updated: 2022-03-21 1357
 
 ### Hardware 와 Software
 - 편집기(Text Editor)는 엄연한 시스템 소프트웨어
-- 에니악 - 논리 회로를 전선을 여기저기 꼽아가며 프로그래밍
+- 에니악 - 전선을 여기저기 꼽아가며 논리회로를 물리적으로 프로그래밍
 - 천공 카드 -> 소프트웨어
 + 한 줄 한 줄 편집 -> 전체 화면 편집
 + GPU 가속
@@ -23,7 +23,7 @@ updated: 2022-03-21 1357
 	- 1999, [nano](https://www.nano-editor.org/)
 - 1991, [vim](https://www.vim.org/)
 
---
+---
 
  현대 유명 Editor (1/2)
  
@@ -38,7 +38,7 @@ updated: 2022-03-21 1357
 9. Coffee Cup- The HTML Editor.
 10. TextMate
 
----
+--
 
 
 현대 유명 Editor (2/2)
@@ -76,6 +76,7 @@ Integrated Development Environment
 ### IDE 기능
 - 프로젝트 관리
 - 컴파일(빌딩), 디버깅, 버전관리(SVN, git 연동)
+- ctags: 함수, 변수, 클래스 등의 인덱스 관리
 - 파일 업로드 / 다운로드
 
 ---
