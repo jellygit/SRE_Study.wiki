@@ -1,6 +1,6 @@
 ---
-created: 2022-03-21 1353
-updated: 2022-03-21 1357
+created: 2022-04-21 1733
+updated: 2022-04-21 1733
 ---
 Site Reliability Engineering
 ===================
@@ -54,6 +54,7 @@ Site Reliability Engineering
 - [[Software License]]: 다양한 소프트웨어 라이선스의 이해
 ### 질문 잘하는 방법
 - [[How To Ask Questions The Smart Way]]
+
 ### 자율학습: IT 엔지니어 기초 상식
 
 | 제목                                                                                                      | 분류               | 설명                                                                     |
@@ -71,6 +72,7 @@ Site Reliability Engineering
 - 퍼블릭 클라우드 서비스(PCP, Public Cloud Provider) 현황
 - 기본 네트워크 구성 - 인스턴스 생성
 - Wordpress WEB / DB 분리 구성
+	- [[2022-04_SRE_Practice]]
 
 ---
 
