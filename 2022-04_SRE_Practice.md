@@ -1,11 +1,8 @@
----
-created: 2022-04-21 1733
-updated: 2022-04-21 1734
----
 ### 웹 서비스 구성
+- 요구사항: 개개인이 생성하는 자원 구분 가능하도록 실습 과정 중 생성하는 모든 리소스에 태그 작성 (AWS IAM 계정명 기입)
+
 #### 1. AWS EC2 101
 - 목표: 실습 PC에서 AWS 인스턴스에 실행되는 Wordpress 실행
-- 요구사항: 실습자 간 자원 구분 가능하도록 실습 과정 중 생성하는 모든 리소스에 태그 작성 (AWS IAM 계정명 기입)
 ```mermaid  
 graph TD;  
 	subgraph outside
@@ -64,8 +61,8 @@ graph TD;
 			DB[DB]
 		end
 	end
-	C --> |HTTP,HTTPS|ALB
-	ALB --> |???|WEB1 & WEB2
+	C --> |HTTP,HTTPS| ALB
+	ALB --> |HTTP| WEB1 & WEB2
 	WEB1 -.-> |TCP/3306|DB
 	WEB2 -.-> |TCP/3306|DB
 ```
