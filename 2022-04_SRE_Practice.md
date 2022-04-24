@@ -62,7 +62,8 @@ graph TD;
 		end
 	end
 	C --> |HTTP,HTTPS| ALB
-	ALB --> |HTTP| WEB1 & WEB2
+	ALB --> |80| WEB1
+	ALB --> |80| WEB2
 	WEB1 -.-> |TCP/3306|DB
 	WEB2 -.-> |TCP/3306|DB
 ```
