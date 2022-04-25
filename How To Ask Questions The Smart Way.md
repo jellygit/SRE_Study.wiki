@@ -1,7 +1,3 @@
----
-created: 2022-04-21 1734
-updated: 2022-04-21 1734
----
 ## 똑똑하게 질문하기
 
 ---
@@ -29,7 +25,8 @@ updated: 2022-04-21 1734
 	
 ---
 
-### Stackoverflow, Asking a good question
+### Stackoverflow
+### Asking a good question
 1. 문제를 요약합니다.
 	1. 목표에 대한 세부 정보 포함
 	2. 예상 결과 및 실제 결과 설명

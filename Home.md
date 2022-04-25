@@ -1,7 +1,3 @@
----
-created: 2022-04-21 1733
-updated: 2022-04-21 1733
----
 Site Reliability Engineering
 ===================
 
