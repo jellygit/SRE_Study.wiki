@@ -4,7 +4,8 @@
 2. 해외 결제 되는 카드가 있어야 함
 	1. 비자, 마스터, 아멕스, JCB, 유니온 페이
 	1. 세금계산서 발행은 가능하다고 하나 제약 사항 있음
-![[Screenshot 2022-04-13 at 12-44-10 AWS Console - Signup.png]]
+
+![[Screenshot 2022-04-13 at 12-44-10 AWS Console - Signup.png.png]]
 
 ![[Screenshot 2022-04-13 at 12-46-20 아마존 이커머스 멀티인증창.png]]
 

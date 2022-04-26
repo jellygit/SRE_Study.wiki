@@ -1,6 +1,7 @@
 ### 자신만의 지식베이스 / 핸드북을 만들자
 
-note: 컨플루언스나 모니위키가 KB 에 해당, 그러나 온라인이어야 조회 가능: 오프라인에선???
+note:
+- 컨플루언스나 모니위키가 KB 에 해당, 그러나 온라인이어야 조회 가능: 오프라인에선???
 
 ---
 
@@ -76,18 +77,29 @@ note:
 
 ---
 
-| 프로그램명                                           | sync        | 모바일 APP | 비용 | 데이터 형식      |
-| ---------------------------------------------------- | ----------- | ---------- | ---- | ---------------- |
-| [Obsidian](https://obsidian.md/)                     | O           | O          | 무료 | markdown         |
-| [Notion](https://www.notion.so/)                     | O           | O          | 유료 | 자체 포멧        |
-| [moinmoin](http://moinmo.in/)                        | X           | X          | 무료 | TEXT(moinmoin)   |
-| [Evernote](https://evernote.com/intl/ko)             | O           | O          | 유료 | markdown(plugin) |
-| [Visual Studio Code](https://code.visualstudio.com/) | O (git연동) | X, web          | 무료 | markdown(plugin, foam) |
+| 프로그램명                                           | sync        | 모바일 APP | 비용 | 데이터 형식            |
+| ---------------------------------------------------- | ----------- | ---------- | ---- | ---------------------- |
+| [Obsidian](https://obsidian.md/)                     | O           | O          | 무료 | markdown               |
+| [Notion](https://www.notion.so/)                     | O           | O          | 유료 | 자체 포멧              |
+| [moinmoin](http://moinmo.in/)                        | X           | X          | 무료 | TEXT(moinmoin)         |
+| [Evernote](https://evernote.com/intl/ko)             | O           | O          | 유료 | markdown(plugin)       |
+| [Visual Studio Code](https://code.visualstudio.com/) | O (git연동) | X, web     | 무료 | markdown(plugin, foam) |
+| One note                                             | O           | O          | X    | 자체 포멧(.one)                       |
 
 note: 
 - obsidian: version history 혹은 version control 까지 하려면 obisidian + git 을 써야 하나, 이 경우 여러 장치에서 관리가 어렵다.
 - moinmoin: 로컬 시스템에서 실행하는 위키로 사용 가능함. 모바일 장치에서 사용하긴 어렵다.
 - notion: 온/오프라인 사용 및 동기화, 버전 컨트롤, 여러 장치 사용, 모바일에서 사용 모두 만족하나 문서 생성 수 제한 있음 - 유료버전 써야 함
+- Onenote: 데스크톱, 모바일 사용 가능 
+- 본문 내용 검색 가능 여부, 비용, 연동 기기(개인 리눅스 머신이 있으면 선택지가 많아짐) 등을 종합적으로 고려 필요
+
+---
+
+### KB 용 앱 골라주세요!
+- 종합 평가 시: Obsidian
+	+ 주관적 평가임, 성향에 따라 달라질 수밖에 없음
+- 손에 맞는, 중요시 하는 가치에 따라 선택지가 달라짐
+- 데이터 연동 가능한 개인 리눅스 머신이 있으면 선택지 넓어짐
 
 ---
 

@@ -5,6 +5,8 @@ Site Reliability Engineering
 - IT 운영에 대한 소프트웨어 엔지니어링 접근 방식
 - [Redhat 의 SRE 정의](https://www.redhat.com/ko/topics/devops/what-is-sre)
 
+---
+
 ## SRE 팀의 역할
 - 코드의 배포
 - 설정
@@ -15,6 +17,8 @@ Site Reliability Engineering
 	- 변경 관리
 	- 비상 대응
 	- 용량 관리
+
+---
 
 ### 목적
 1. 차세대 운영시스템 운영기술 사전 연구 및 습득
@@ -31,6 +35,8 @@ Site Reliability Engineering
 	- 개인적으로 AWS 계정 생성하여 테스트, 학습 진행 하였으나 소규모 기능 테스트에 제한됨
 	- 기업용 기능: 망분리(VPC), 망간 통신
 	- [[k8s]]
+
+---
 
 ### 기대 효과
 - 인프라 구성 테스트 가능: HCI, 가상화 환경의 네트워크, 서버, 보안 등 인프라 구성을 다날 환경과 별도 '격리된' 환경에서 구성
